@@ -26,3 +26,8 @@ RNN Articles:
 1. https://medium.com/@sachinsoni600517/recurrent-neural-networks-rnn-from-basic-to-advanced-1da22aafa009
 2. https://aws.amazon.com/what-is/recurrent-neural-network/
 3. https://www.ibm.com/think/topics/recurrent-neural-networks
+
+Andrej Karaphty (different blogs on different websites)
+Blog-website1: https://karpathy.github.io
+Blog-website2: https://karpathy.medium.com
+Blog-website3: https://karpathy.bearblog.dev/blog/
