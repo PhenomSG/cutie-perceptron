@@ -7,3 +7,17 @@ backpropogation viz: https://developers-dot-devsite-v2-prod.appspot.com/machine-
 dem demo: https://deeplizard.com/resource/pavq7noze2
 
 keras blog on data augmentation: https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
+
+[Truely a marvel]
+Stanford Cheatsheet: https://stanford.edu/~shervine/teaching/cs-221/
+Contains cheatsheet for courses 
+1) CS-221: artificial intelligence
+2) CS-229: machine learning
+3) CS-230: deep learning
+
+deep learning CMU course: https://deeplearning.cs.cmu.edu/S26/index.html
+
+Shervine & Afshine Amini: https://stanford.edu/~shervine/
+My twin brother Afshine and I have been teaching the following courses at Stanford:
+• CME 295: Transformers & Large Language Models since Spring 2025.
+• CME 296: Diffusion & Large Vision Models since Spring 2026.
