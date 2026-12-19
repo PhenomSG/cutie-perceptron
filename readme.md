@@ -1,33 +1,40 @@
-The Blog is here at: <link>
+# Cutie Perceptron
 
-for graphing and understanding: https://www.desmos.com/calculator
+A collection of useful articles, visualizations, and learning resources for machine learning and deep learning.
 
-backpropogation viz: https://developers-dot-devsite-v2-prod.appspot.com/machine-learning/crash-course/backprop-scroll
+## Blog
 
-dem demo: https://deeplizard.com/resource/pavq7noze2
+- [Cutie Perceptron Blog](<link>)
 
-keras blog on data augmentation: https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html
+## Interactive Learning
 
-[Truely a marvel]
-Stanford Cheatsheet: https://stanford.edu/~shervine/teaching/cs-221/
-Contains cheatsheet for courses 
-1) CS-221: artificial intelligence
-2) CS-229: machine learning
-3) CS-230: deep learning
+- [Desmos Calculator](https://www.desmos.com/calculator) — Graph functions and build an intuition for mathematical concepts.
+- [Backpropagation Visualization](https://developers-dot-devsite-v2-prod.appspot.com/machine-learning/crash-course/backprop-scroll) — Explore how backpropagation works interactively.
+- [DeepLizard Demo](https://deeplizard.com/resource/pavq7noze2) — A visual neural-network demonstration.
+- [Keras: Building Powerful Image Classification Models with Very Little Data](https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html) — Image classification with data augmentation.
 
-deep learning CMU course: https://deeplearning.cs.cmu.edu/S26/index.html
+## Stanford Cheat Sheets
 
-Shervine & Afshine Amini: https://stanford.edu/~shervine/
-My twin brother Afshine and I have been teaching the following courses at Stanford:
-• CME 295: Transformers & Large Language Models since Spring 2025.
-• CME 296: Diffusion & Large Vision Models since Spring 2026.
+The Stanford cheat sheets by Shervine Amidi and Afshine Amidi cover:
 
-RNN Articles:
-1. https://medium.com/@sachinsoni600517/recurrent-neural-networks-rnn-from-basic-to-advanced-1da22aafa009
-2. https://aws.amazon.com/what-is/recurrent-neural-network/
-3. https://www.ibm.com/think/topics/recurrent-neural-networks
+- [CS-221: Artificial Intelligence](https://stanford.edu/~shervine/teaching/cs-221/)
+- [CS-229: Machine Learning](https://stanford.edu/~shervine/teaching/cs-229/)
+- [CS-230: Deep Learning](https://stanford.edu/~shervine/teaching/cs-230/)
 
-Andrej Karaphty (different blogs on different websites)
-Blog-website1: https://karpathy.github.io
-Blog-website2: https://karpathy.medium.com
-Blog-website3: https://karpathy.bearblog.dev/blog/
+## Courses
+
+- [CMU Deep Learning, Spring 2026](https://deeplizard.com/resource/pavq7noze2) — Carnegie Mellon University's deep learning course.
+- [CME 295: Transformers and Large Language Models](https://stanford.edu/~shervine/) — Taught by Shervine and Afshine Amidi since Spring 2025.
+- [CME 296: Diffusion and Large Vision Models](https://stanford.edu/~shervine/) — Taught by Shervine and Afshine Amidi since Spring 2026.
+
+## Recurrent Neural Networks
+
+- [RNN: From Basic to Advanced](https://medium.com/@sachinsoni600517/recurrent-neural-networks-rnn-from-basic-to-advanced-1da22aafa009)
+- [What Is a Recurrent Neural Network?](https://aws.amazon.com/what-is/recurrent-neural-network/)
+- [Recurrent Neural Networks](https://www.ibm.com/think/topics/recurrent-neural-networks)
+
+## Andrej Karpathy's Blogs
+
+- [karpathy.github.io](https://karpathy.github.io)
+- [Andrej Karpathy on Medium](https://karpathy.medium.com)
+- [Andrej Karpathy's Bear Blog](https://karpathy.bearblog.dev/blog/)
