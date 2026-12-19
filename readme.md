@@ -21,3 +21,8 @@ Shervine & Afshine Amini: https://stanford.edu/~shervine/
 My twin brother Afshine and I have been teaching the following courses at Stanford:
 • CME 295: Transformers & Large Language Models since Spring 2025.
 • CME 296: Diffusion & Large Vision Models since Spring 2026.
+
+RNN Articles:
+1. https://medium.com/@sachinsoni600517/recurrent-neural-networks-rnn-from-basic-to-advanced-1da22aafa009
+2. https://aws.amazon.com/what-is/recurrent-neural-network/
+3. https://www.ibm.com/think/topics/recurrent-neural-networks
