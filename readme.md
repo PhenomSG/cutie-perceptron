@@ -23,7 +23,7 @@ The Stanford cheat sheets by Shervine Amidi and Afshine Amidi cover:
 
 ## Courses
 
-- [CMU Deep Learning, Spring 2026](https://deeplizard.com/resource/pavq7noze2) — Carnegie Mellon University's deep learning course.
+- [CMU Deep Learning, Spring 2026](https://deeplearning.cs.cmu.edu/S26/index.html) — Carnegie Mellon University's deep learning course.
 - [CME 295: Transformers and Large Language Models](https://stanford.edu/~shervine/) — Taught by Shervine and Afshine Amidi since Spring 2025.
 - [CME 296: Diffusion and Large Vision Models](https://stanford.edu/~shervine/) — Taught by Shervine and Afshine Amidi since Spring 2026.
 
