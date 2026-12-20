@@ -44,6 +44,8 @@ The Stanford cheat sheets by Shervine Amidi and Afshine Amidi cover:
 ## Christopher olah(co founder anthropic) blog
 - https://colah.github.io
 
+good website also a book: https://d2l.ai/chapter_recurrent-modern/lstm.html
+
 
 
 
