@@ -38,3 +38,15 @@ The Stanford cheat sheets by Shervine Amidi and Afshine Amidi cover:
 - [karpathy.github.io](https://karpathy.github.io)
 - [Andrej Karpathy on Medium](https://karpathy.medium.com)
 - [Andrej Karpathy's Bear Blog](https://karpathy.bearblog.dev/blog/)
+
+
+
+## Christopher olah(co founder anthropic) blog
+- https://colah.github.io
+
+
+
+
+
+
+
