@@ -47,6 +47,11 @@ The Stanford cheat sheets by Shervine Amidi and Afshine Amidi cover:
 good website also a book: https://d2l.ai/chapter_recurrent-modern/lstm.html
 
 
+SEQ2SEQ Keras article: https://blog.keras.io/a-ten-minute-introduction-to-sequence-to-sequence-learning-in-keras.html
+
+
+
+
 
 
 
